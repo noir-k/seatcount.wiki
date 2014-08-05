@@ -32,6 +32,9 @@ http://www.d-improvement.jp/learning/processing/
 https://github.com/b-g/processing-sublime
 ※上記で使われているSublimeTextのPackage
 
+* Sublime 2 Text Package | git
+https://github.com/kemayo/sublime-text-git/wiki
+
 * 筑波大の講義サイト
 http://www.geijutsu.tsukuba.ac.jp/~fumiaki/class2014/processing2014/index_p5.html
 
