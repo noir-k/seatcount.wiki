@@ -22,13 +22,17 @@ posx[i], posy[i]
 
 ***
 
-* エディタとしてSublimeText2を利用する
+* Processing学習ノート｜エディタとしてSublimeText2を利用する
 http://www.d-improvement.jp/learning/processing/tutorial/sublime-text-2.html
-※このサイトはよく出来てる。
+※このサイトはよく出来てる。このページの下部か、次のトップから。
+http://www.d-improvement.jp/learning/processing/
 
 * 筑波大の講義サイト
 http://www.geijutsu.tsukuba.ac.jp/~fumiaki/class2014/processing2014/index_p5.html
 
+* Processing最速基礎入門
+http://www.catch.jp/wiki/index.php?Processing%B4%F0%C1%C3%BA%C7%C2%AE%C6%FE%CC%E7
+※良い。同じサイト内にprocessing.jsの記事もあり。
 
 ***
 以下、あんまり関係ないやつ。
