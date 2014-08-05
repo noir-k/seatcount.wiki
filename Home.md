@@ -28,6 +28,10 @@ http://www.d-improvement.jp/learning/processing/tutorial/sublime-text-2.html
 ※このサイトはよく出来てる。このページの下部か、次のトップから。
 http://www.d-improvement.jp/learning/processing/
 
+* Sublime 2 Text Package | processing
+https://github.com/b-g/processing-sublime
+※上記で使われているSublimeTextのPackage
+
 * 筑波大の講義サイト
 http://www.geijutsu.tsukuba.ac.jp/~fumiaki/class2014/processing2014/index_p5.html
 
