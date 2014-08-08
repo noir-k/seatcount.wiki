@@ -11,12 +11,6 @@
 * 元の大きさに戻ると最大時の大きさに応じた花火が打ち上がる
 * 別のイスワルギと衝突すると、小さい方に大きい方が吸われる
 
-### code parts
-```java
-posx[i], posy[i]
-// posy[i]は基本的に同じwidth/2を想定
-```
-
 ### memo
 * 米光ルイージ理論
 
@@ -41,6 +35,9 @@ http://www.geijutsu.tsukuba.ac.jp/~fumiaki/class2014/processing2014/index_p5.htm
 * Processing最速基礎入門
 http://www.catch.jp/wiki/index.php?Processing%B4%F0%C1%C3%BA%C7%C2%AE%C6%FE%CC%E7
 ※良い。同じサイト内にprocessing.jsの記事もあり。
+
+* クイックリファレンス（武蔵野電波）
+http://www.musashinodenpa.com/p5/index.php
 
 ***
 以下、あんまり関係ないやつ。
