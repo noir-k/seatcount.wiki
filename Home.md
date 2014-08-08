@@ -39,6 +39,9 @@ http://www.catch.jp/wiki/index.php?Processing%B4%F0%C1%C3%BA%C7%C2%AE%C6%FE%CC%E
 * クイックリファレンス（武蔵野電波）
 http://www.musashinodenpa.com/p5/index.php
 
+* 作例
+http://mimibue.seesaa.net/
+
 ***
 以下、あんまり関係ないやつ。
 * https://github.com/Shinpeim/introduction-to-git/blob/master/01_what_is_git.md
