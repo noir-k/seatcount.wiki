@@ -42,6 +42,9 @@ http://www.musashinodenpa.com/p5/index.php
 * 作例
 http://mimibue.seesaa.net/
 
+* 参考になりそうなsketch
+http://www.openprocessing.org/sketch/17259
+
 ***
 以下、あんまり関係ないやつ。
 * https://github.com/Shinpeim/introduction-to-git/blob/master/01_what_is_git.md
