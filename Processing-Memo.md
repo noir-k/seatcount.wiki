@@ -8,5 +8,5 @@ background(R, G, B, alpha); // 背景
 fill(R, G, B, alpha); // 塗りの色
 stroke(R, G, B, alpha); // 線の色
 
-// alphaは0（透明）～100（不透明）
+// alphaは0（透明）～255（不透明）
 ```
