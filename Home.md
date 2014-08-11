@@ -47,5 +47,6 @@ http://www.openprocessing.org/sketch/17259
 
 ***
 以下、あんまり関係ないやつ。
+* https://github.com/github/gitignore/blob/master/Processing.gitignore
 * https://github.com/Shinpeim/introduction-to-git/blob/master/01_what_is_git.md
 * https://github.com/masaru-b-cl/introduction-to-vcs/blob/master/4.end-of-world-with-only-vcs.md
